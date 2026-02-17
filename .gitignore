@@ -2,3 +2,8 @@
 __pycache__/
 lib/
 .DS_Store
+*.egg-info/
+dist/
+build/
+.venv/
+*.pyc

@@ -1,6 +1,6 @@
-# {{crew_name}} Crew
+# Book Writing Flow
 
-Welcome to the {{crew_name}} Crew project, powered by [crewAI](https://crewai.com). This template is designed to help you set up a multi-agent AI system with ease, leveraging the powerful and flexible framework provided by crewAI. Our goal is to enable your agents to collaborate effectively on complex tasks, maximizing their collective intelligence and capabilities.
+Welcome to the Book Writing Flow project, powered by [crewAI](https://crewai.com). This project uses a multi-agent AI system to automatically generate structured books on any topic, leveraging the powerful and flexible framework provided by crewAI. Agents collaborate to first create an outline, then write chapters in parallel.
 
 ## Installation
 
@@ -38,7 +38,7 @@ crewai run
 
 This command initializes the book_writing_flow Flow as defined in your configuration.
 
-This example, unmodified, will run the create a `report.md` file with the output of a research on LLMs in the root folder.
+This will run the flow and generate a book in markdown format in the project directory.
 
 ## Understanding Your Crew
 
@@ -46,7 +46,7 @@ The book_writing_flow Crew is composed of multiple AI agents, each with unique r
 
 ## Support
 
-For support, questions, or feedback regarding the {{crew_name}} Crew or crewAI.
+For support, questions, or feedback regarding the Book Writing Flow project or crewAI.
 
 - Visit our [documentation](https://docs.crewai.com)
 - Reach out to us through our [GitHub repository](https://github.com/joaomdmoura/crewai)
