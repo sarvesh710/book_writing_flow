@@ -40,9 +40,14 @@ This command initializes the book_writing_flow Flow as defined in your configura
 
 This will run the flow and generate a book in markdown format in the project directory.
 
-## Understanding Your Crew
+## Understanding the Flow
 
-The book_writing_flow Crew is composed of multiple AI agents, each with unique roles, goals, and tools. These agents collaborate on a series of tasks, defined in `config/tasks.yaml`, leveraging their collective skills to achieve complex objectives. The `config/agents.yaml` file outlines the capabilities and configurations of each agent in your crew.
+The Book Writing Flow uses two specialized crews working in sequence:
+
+1. **Outline Crew** — Analyzes the given topic and generates a structured book outline with chapter titles
+2. **Writer Crew** — Takes each chapter title and writes the full chapter content, running in parallel via `asyncio` for faster generation
+
+The flow is defined in `src/book_writing_flow/main.py`. Agent roles and tasks are configured in `config/agents.yaml` and `config/tasks.yaml` within each crew's directory.
 
 ## Support
 
